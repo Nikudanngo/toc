@@ -20,6 +20,12 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
 
+## Type checking
+
+`npm run build` runs Next.js's normal build checks, then runs a separate TypeScript 7 check against the generated route types. `npm run typecheck` runs that check on its own.
+
+Keep the JavaScript-based TypeScript 6 package until `typescript-eslint` supports the native TypeScript 7 compiler. The `typescript-native` alias lets us enforce TypeScript 7 diagnostics without bypassing ESLint's supported compiler range.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
